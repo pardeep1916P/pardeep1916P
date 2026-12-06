@@ -1,229 +1,115 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=200&amp;section=header&amp;text=Charan%20Chaitanya&amp;fontSize=42&amp;fontColor=fff&amp;animation=fadeIn&amp;fontAlignY=28&amp;desc=Cloud%20and%20DevOps%20Enthusiast%20-%20Problem%20Solver%20-%20Tech%20Explorer&amp;descAlignY=51&amp;descSize=16" alt="header"/>
-
-<!-- [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7F4&center=true&vCenter=true&width=600&lines=Cloud+Computing+Enthusiast+☁️;DevOps+Engineer+in+Making+🚀;Open+Source+Contributor+🌟)](https://git.io/typing-svg) -->
-
-<p align="center">
-  <a href="https://github.com/pardeep1916P">
-    <img src="https://komarev.com/ghpvc/?username=pardeep1916P&style=for-the-badge&color=blueviolet&logo=eye&logoColor=white" alt="Profile views"/>
-  </a>
-  <a href="https://github.com/pardeep1916P?tab=followers">
-    <img src="https://img.shields.io/github/followers/pardeep1916P?style=for-the-badge&logo=usergroup&logoColor=white&color=22c55e&label=Followers" alt="Followers"/>
-  </a>
-  <a href="https://github.com/pardeep1916P?tab=repositories">
-    <img src="https://img.shields.io/github/stars/pardeep1916P?style=for-the-badge&logo=apachespark&logoColor=white&color=0ea5e9&label=Stars" alt="Stars"/>
-  </a>
-</p>
-
-<h3 align="center">🎓 Computer Science Student | Gudlavalleru Engineering College (4th Year)</h3>
-<h3 align="center">💻 Building Scalable Solutions with Modern Technologies</h3>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🚀 About Me
-
-```yaml
-name: Charan Chaitanya
-role: Cloud & DevOps Enthusiast
-education: Computer Science Engineering (4th Year)
-location: India 🇮🇳
-interests:
-  - ☁️ Cloud Computing (AWS, GCP)
-  - 🔄 DevOps & CI/CD
-  - 📦 Containerization & Orchestration
-  - 🏗️ Infrastructure as Code
-  - ⚡ Serverless Architecture
-currently_learning:
-  - 📚 Java, Python, Data Structures & Algorithms
-  - 🐳 Docker & Kubernetes
-  - 🔧 Terraform & Ansible
-  - 🚀 Jenkins & GitHub Actions
-hobbies: ["💻 Coding", "🧩 Problem Solving", "📖 Learning New Technologies"]
-```
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/chinnu-4a7174306">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:chaitanyacharan07@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/pardeep1916P">
-    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://charan-chaitanya-devanaboyina.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 💻 Tech Stack
-
-<div align="center">
-
-### 🌟 Languages & Frontend
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-### ☁️ Cloud & Hosting
-<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/411d3d1015704663a0dcbb2e424b3713" target="_blank">
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Certified Solutions Architect"/>
-</a>
-<img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
-<img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-<img src="https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
-
-### 🔧 DevOps & Tools
-<a href="https://github.com/pardeep1916P/docker.git">
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</a>
-<img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<a href="https://github.com/pardeep1916P/Terraform-Learnings-.git">
-  <img src="https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-</a>
-<img src="https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-<img src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-<img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=pardeep1916P&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=pardeep1916P&theme=radical&hide_border=false&fire=FFD700&ring=FFD700&currStreakLabel=FFD700" alt="GitHub Streak" />
-</div>
-
-
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pardeep1916P&theme=radical&hide_border=true&layout=compact&langs_count=8&card_width=400" alt="Top Languages" />
-  <a href="https://github.com/pardeep1916P/DSA_JAVA">
-    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=pardeep1916P&repo=DSA_JAVA&theme=radical&hide_border=true&show_owner=true" alt="DSA Java Repo" />
-  </a>
-</div>
-
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pardeep1916P&bg_color=141321&color=ff428e&line=a900ff&point=ff428e&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<!-- ## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=pardeep1916P&theme=radical) -->
-
-## 💫 What Sets Me Apart
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Cloud+%26+DevOps+Enthusiast;AWS+Certified+Solutions+Architect;Learning+Docker+%2B+Kubernetes;Building+with+Terraform;Passionate+About+Automation)](https://git.io/typing-svg)
-
-<br/>
-
-<table align="center">
+<table width="100%">
 <tr>
-<td align="center" width="50%">
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · pardeep1916p</sub></p>
+<h1>Devanaboyina Charan Chaitanya</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-### 🎓 Certifications
-<img src="https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=flat-square&logo=amazonaws&logoColor=white" height="28"/>
-<br/>
-<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/411d3d1015704663a0dcbb2e424b3713">
-<img src="https://img.shields.io/badge/🔗_Verify-232F3E?style=flat-square" height="28"/>
-</a>
-
+<p><a href="https://github.com/pardeep1916p">GitHub</a> &nbsp;·&nbsp; <a href="https://charan-chaitanya-devanaboyina.vercel.app/">Website</a></p>
 </td>
-<td align="center" width="50%">
-
-### 🔥 GitHub Streak
-<img src="https://img.shields.io/badge/365+-00D9FF?style=flat-square&logo=github&logoColor=white&label=Days" height="28"/>
-<br/>
-<img src="https://img.shields.io/badge/Consistent_Contributor-181717?style=flat-square&logo=githubactions&logoColor=white" height="28"/>
-
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/168327487?u=412acf2b869381ba49205a7abc377a64c99f6529&amp;v=4" width="180" alt="Devanaboyina Charan Chaitanya GitHub avatar" />
 </td>
 </tr>
+</table>
+</div>
 
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
 <tr>
-<td align="center">
-
-### ☁️ Cloud Mastery
-<img src="https://img.shields.io/badge/AWS-Proficient-FF9900?style=flat-square&logo=amazonaws" height="25"/>
-<img src="https://img.shields.io/badge/GCP-Learning-4285F4?style=flat-square&logo=googlecloud" height="25"/>
-
-</td>
-<td align="center">
-
-### 🛠️ DevOps Stack
-<img src="https://img.shields.io/badge/Docker-Expert-0db7ed?style=flat-square&logo=docker" height="25"/>
-<img src="https://img.shields.io/badge/K8s-Learning-326ce5?style=flat-square&logo=kubernetes" height="25"/>
-
-</td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · PHP · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>32 repositories · 130 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>357 contributions · 67 active days</p></td>
 </tr>
+</table>
 
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
 <tr>
-<td align="center">
+<td width="25%" align="center"><strong>32</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>130</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>357</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>38</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-### 📚 Code Portfolio
-<img src="https://img.shields.io/badge/Java-Main_Language-ED8B00?style=flat-square&logo=openjdk" height="25"/>
-<img src="https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python" height="25"/>
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pardeep1916p"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Devanaboyina Charan Chaitanya GitHub proof metrics" />
+</picture></a>
+</p>
 
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&repos=pardeep1916p%2FMyportfolio_%2Cpardeep1916p%2FStoreIt-2%2Cpardeep1916p%2Fserverless-Chat-app%2Cpardeep1916p%2Fimage-recognition-using-aws-rekognition&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&repos=pardeep1916p%2FMyportfolio_%2Cpardeep1916p%2FStoreIt-2%2Cpardeep1916p%2Fserverless-Chat-app%2Cpardeep1916p%2Fimage-recognition-using-aws-rekognition&v=recruiter-projects-1&mode=dark" width="100%" alt="Devanaboyina Charan Chaitanya selected projects" />
+</picture>
 </td>
-<td align="center">
-
-### 🎯 Focus Areas
-<img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=flat-square&logo=terraform" height="25"/>
-<img src="https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?style=flat-square&logo=jenkins" height="25"/>
-
+<td width="42%" valign="top">
+<h3><a href="https://github.com/pardeep1916P/Myportfolio_">Myportfolio_</a></h3>
+<p>A portfolio to know more about me built using cursorAi and inspired by webdevs</p>
+<p><sub>Astro · ⭐ 7 · 🍴 0</sub></p>
+<p><a href="https://github.com/pardeep1916P/Myportfolio_">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
-</div>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/pardeep1916P/StoreIt-2">StoreIt-2</a></h3><p>Cloud File Storage Platform</p><p><sub>TypeScript · ⭐ 7</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/pardeep1916P/serverless-Chat-app">serverless-Chat-app</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 7</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/pardeep1916P/image-recognition-using-aws-rekognition">image-recognition-using-aws-rekognition</a></h3><p>A simple image Labeler project which uses Amazon Rekognition service for the object recognition and label it with confidence percentage</p><p><sub>TypeScript · ⭐ 7</sub></p></td>
+</tr>
+</table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<h2>Technical toolkit</h2>
 
-## 🚀 Space Shooter — Contribution Graph Game
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Devanaboyina Charan Chaitanya technology stack" />
+</picture>
+</p>
 
-<div align="center">
-  <img src="game.gif" alt="GitHub Space Shooter — Contribution Graph Game" width="1000"/>
-  <br/>
-  <!-- <sub>🎮 My GitHub contributions transformed into a Space Shooter game!</sub> -->
-</div>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>46% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>Astro</strong><br /><sub>5% of public code</sub></td>
+</tr>
+</table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<h2>Consistency signal</h2>
 
-## ✍️ Random Dev Quote
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=pardeep1916p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168327487%3Fu%3D412acf2b869381ba49205a7abc377a64c99f6529%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Devanaboyina Charan Chaitanya contribution activity" />
+</picture>
+</p>
 
-<div align="center">
-  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<hr />
 
-</div>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/pardeep1916p">GitHub</a><br /><a href="https://charan-chaitanya-devanaboyina.vercel.app/">Website</a></td>
+</tr>
+</table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-
-### 💡 "Code is like humor. When you have to explain it, it's bad!" 
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=150&amp;section=footer&amp;text=Show%20some%20love❤️%20by%20starring%20the%20repos!&amp;fontSize=20&amp;fontColor=fff&amp;fontAlignY=80" alt="footer"/>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center"><sub>Devanaboyina Charan Chaitanya · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pardeep1916p">GitSkins</a></sub></p>
