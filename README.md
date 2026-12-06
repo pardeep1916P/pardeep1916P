@@ -111,5 +111,3 @@
 <td width="38%" valign="middle" align="right"><a href="https://github.com/pardeep1916p">GitHub</a><br /><a href="https://charan-chaitanya-devanaboyina.vercel.app/">Website</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>Devanaboyina Charan Chaitanya · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pardeep1916p">GitSkins</a></sub></p>
