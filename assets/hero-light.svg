@@ -1,19 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="116" viewBox="0 0 480 116" role="img" aria-labelledby="t">
 <title id="t">Charan Chaitanya, Cloud and DevOps engineer</title>
-<desc id="d">A serverless architecture: API Gateway calls Lambda, which uses Cognito, DynamoDB and S3.</desc>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
-.n{font:600 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328}
-.p{stroke-dasharray:0 200;opacity:0}
-@media (prefers-reduced-motion:no-preference){
-.p{stroke-dasharray:22 200;animation:3.6s linear infinite backwards}
-.pa{animation-name:a}.pb,.pc,.pd{animation-name:b}
-@keyframes a{0%{stroke-dashoffset:22;opacity:1}24%{stroke-dashoffset:-100;opacity:1}25%,100%{stroke-dashoffset:-100;opacity:0}}
-@keyframes b{0%,32%{stroke-dashoffset:22;opacity:0}33%{stroke-dashoffset:22;opacity:1}62%{stroke-dashoffset:-100;opacity:1}63%,100%{stroke-dashoffset:-100;opacity:0}}
-}
-</style>
-<text x="0" y="104" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Charan Chaitanya</text>
-<text x="2" y="148" font-size="27" font-weight="500" fill="#047857">Cloud &amp; DevOps engineer</text>
-<path d="M646 110H690" fill="none" stroke="#d1d9e0" stroke-width="2"/><path d="M770 110H786C800 110 800 46 814 46H826" fill="none" stroke="#d1d9e0" stroke-width="2"/><path d="M770 110H826" fill="none" stroke="#d1d9e0" stroke-width="2"/><path d="M770 110H786C800 110 800 174 814 174H826" fill="none" stroke="#d1d9e0" stroke-width="2"/><path class="p pa" d="M646 110H690" pathLength="100" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/><path class="p pb" d="M770 110H786C800 110 800 46 814 46H826" pathLength="100" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/><path class="p pc" d="M770 110H826" pathLength="100" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/><path class="p pd" d="M770 110H786C800 110 800 174 814 174H826" pathLength="100" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/>
-<rect x="518" y="87" width="128" height="46" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="n" x="582.0" y="116" text-anchor="middle">API Gateway</text><rect x="690" y="87" width="80" height="46" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="n" x="730.0" y="116" text-anchor="middle">Lambda</text><rect x="826" y="23" width="118" height="46" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="n" x="885.0" y="52" text-anchor="middle">Cognito</text><rect x="826" y="87" width="118" height="46" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="n" x="885.0" y="116" text-anchor="middle">DynamoDB</text><rect x="826" y="151" width="118" height="46" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="n" x="885.0" y="180" text-anchor="middle">S3</text>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="middle">
+<text x="240" y="58" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Charan Chaitanya</text>
+<text x="240" y="98" font-size="23" fill="#59636e">Cloud &amp; DevOps engineer</text>
+</g>
 </svg>
